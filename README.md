@@ -3,9 +3,8 @@
 Static website: no build step, server or install needed.
 
 ## Run
-Unzip and open index.html in a modern browser. Or serve the folder:
-    python3 -m http.server 8000
-then visit http://localhost:8000
+click on this link and visit the site https://bharatosintprivate.vercel.app/
+
 
 ## Host
 Upload these files to any static host (GitHub Pages, Netlify, Vercel).
